@@ -53,7 +53,7 @@ services:
       # Le dossier doit exister avant de démarrer : Docker ne crée pas un point
       # de montage absent, il refuse de démarrer le conteneur, ce qui se lit
       # comme une panne alors que c'est un dossier manquant.
-      - ${SPEED_DATA:-/volume1/docker/sound-of-speed-serveur}:/data
+      - ${SPEED_DATA:-/volume2/docker/sound-of-speed-serveur}:/data
       # Les anciens dossiers du serveur de fichiers, **en lecture seule**.
       #
       # À décommenter le temps de la reprise, avec la variable SPEED_REPRISE
@@ -61,7 +61,7 @@ services:
       # du conteneur. Le « :ro » n'est pas décoratif : c'est lui qui garantit
       # qu'une reprise ne peut rien abîmer à la source, et non une intention
       # écrite dans le code.
-      # - /volume1/docker/sound-of-speed:/ancien:ro
+      # - /volume2/docker/sound-of-speed:/ancien:ro
     environment:
       # L'adresse **publique** de cette pile, celle que le proxy inversé de DSM
       # expose — pas le port local. Deux piles, deux adresses :
