@@ -56,7 +56,7 @@ n'empêche mécaniquement de régénérer l'un sans l'autre.
 Le modèle de moteur et la réponse d'échappement viennent d'engine-sim
 (© 2022 AngeTheGreat, licence MIT — texte recopié dans
 [`public/impulse/LISEZMOI.md`](../../impulse/LISEZMOI.md)). Les fichiers produits
-ici sont distribués sous la licence de l'application, l'AGPL-3.0.
+ici sont distribués sous la licence de l'application, la licence MIT.
 
 ## Ce qu'elle ne prétend pas être
 

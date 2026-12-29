@@ -1,11 +1,10 @@
 /**
  * L'identité : qui tient le volant.
  *
- * Tout passe par [Better Auth](https://better-auth.com/), sous licence MIT, donc
- * combinable avec l'AGPL de ce dépôt. C'est une bibliothèque qui vit dans ce
- * code et non un service à déployer à côté — c'est ce qui la fait préférer aux
- * solutions qui ajoutent un second moteur avec ses règles dans son propre
- * langage.
+ * Tout passe par [Better Auth](https://better-auth.com/), sous licence MIT
+ * comme ce dépôt. C'est une bibliothèque qui vit dans ce code et non un service
+ * à déployer à côté — c'est ce qui la fait préférer aux solutions qui ajoutent
+ * un second moteur avec ses règles dans son propre langage.
  *
  * **Une seule table d'identité, et c'est `accounts`.** La bibliothèque apporte
  * ses modèles ; elle sait se poser sur des tables qui existent, et c'est le sens
