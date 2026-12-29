@@ -55,6 +55,10 @@ Toutes les évolutions notables du projet. Format
 
 ### Modifié
 
+- **Les fichiers Docker et le README pointent sur `/volume2`.** Le partage `docker`
+  du NAS y a été déplacé. Sur un NAS qui le garde ailleurs, adapter le chemin, ou
+  renseigner `SPEED_DATA` pour la pile du serveur.
+
 - **Le projet passe de l'AGPL-3.0 à la licence MIT.** Le code et les banques
   livrées peuvent être repris dans un autre projet, même fermé, à condition de
   garder la mention de licence. Le lien vers le code reste dans l'accueil et
