@@ -144,6 +144,10 @@ aujourd'hui.
 
 ### AGPL-3.0
 
+> **Remplacée par la licence MIT le 29 décembre 2026**, à la demande de David :
+> le simulateur de moteur doit pouvoir servir dans un autre projet sans lui
+> imposer sa licence. Ce qui suit est l'arbitrage d'origine.
+
 Qui déploie Speed pour d'autres publie ses modifications, même sans distribuer de
 fichier. C'est la seule licence courante qui couvre l'usage en service, ce qu'est
 devenu ce produit. Elle n'empêche ni le déploiement chez soi, ni le fork, ni les

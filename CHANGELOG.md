@@ -55,6 +55,11 @@ Toutes les évolutions notables du projet. Format
 
 ### Modifié
 
+- **Le projet passe de l'AGPL-3.0 à la licence MIT.** Le code et les banques
+  livrées peuvent être repris dans un autre projet, même fermé, à condition de
+  garder la mention de licence. Le lien vers le code reste dans l'accueil et
+  dans l'aide.
+
 - **`cruiseMinRpm` descend de 1 400 à 1 050.** Ce réglage ne pilote plus la
   boîte depuis le lot PLANCHER — il ne sert qu'au guide de création — et il
   déclarait interdit un régime que la boîte tient très bien. Il se cale

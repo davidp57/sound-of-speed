@@ -26,10 +26,8 @@ const auVolant = computed(() => appareil.value === 'voiture')
 /**
  * L'adresse du code source, et la version servie à cette page.
  *
- * L'AGPL-3.0 demande, à sa section 13, que celui qui fait tourner le programme
- * comme service en offre la source aux gens qui s'en servent à distance. Cet
- * écran est le premier qu'ils voient : l'offre y est, en petit, et elle reste
- * aussi dans l'aide de référence.
+ * La licence MIT ne l'exige pas : le lien reste, en petit, pour que qui se sert
+ * de l'application trouve le code. Il est aussi dans l'aide de référence.
  */
 const sourceUrl = 'https://github.com/davidp57/sound-of-speed'
 const appVersion = __APP_VERSION__
@@ -78,7 +76,7 @@ const appVersion = __APP_VERSION__
         <button class="start" @click="$emit('close')">Commencer</button>
 
         <p class="foot">
-          Logiciel libre sous AGPL-3.0 —
+          Logiciel libre sous licence MIT —
           <a :href="sourceUrl" target="_blank" rel="noopener">{{ sourceUrl }}</a>
           <span class="version">version {{ appVersion }}</span>
         </p>
