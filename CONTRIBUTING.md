@@ -88,4 +88,4 @@ au dépôt un échantillon dont vous ne pouvez pas nommer l'auteur et la licence
 ## La licence
 
 En proposant une contribution, vous acceptez qu'elle soit distribuée sous
-l'AGPL-3.0, comme le reste du projet. Voir [`LICENSE`](LICENSE).
+licence MIT, comme le reste du projet. Voir [`LICENSE`](LICENSE).

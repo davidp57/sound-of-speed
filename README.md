@@ -7,10 +7,9 @@ de boîte, et joue le son correspondant à partir d'enregistrements réels. Tout
 règle sans couper le son, et les réglages se rangent dans des profils qu'on
 sauvegarde, exporte et recharge.
 
-**Logiciel libre, sous [AGPL-3.0](LICENSE).** Le code est public, il se forke et
-se déploie chez soi. Si vous le faites tourner comme service pour d'autres, la
-licence demande que vous en offriez la source à ceux qui s'en servent — voir
-[Licence](#licence). Les contributions sont bienvenues :
+**Logiciel libre, sous [licence MIT](LICENSE).** Le code est public, il se forke,
+se déploie chez soi et se reprend dans un autre projet, même fermé, à condition
+de garder la mention de licence — voir [Licence](#licence). Les contributions sont bienvenues :
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
 - [Installer en quatre étapes](#installer-en-quatre-étapes)
@@ -4126,31 +4125,27 @@ dernier état qui a roulé ; il se retrouve avec
 
 ## Licence
 
-Sound of Speed est distribué sous la **[GNU Affero General Public License,
-version 3](LICENSE)**.
+Sound of Speed est distribué sous la **[licence MIT](LICENSE)**.
 
 En clair, et sans que ce paragraphe remplace le texte de la licence :
 
-- vous pouvez **lire, modifier, redistribuer** le code, et le **déployer** chez
-  vous, y compris pour en faire un usage commercial ;
-- si vous le modifiez et que vous le **distribuez**, vos modifications
-  s'accompagnent de leur source, sous la même licence ;
-- et — c'est ce qui distingue l'AGPL de la GPL — si vous le faites tourner
-  **comme service**, pour d'autres personnes, vous devez **offrir la source à
-  ces personnes**, même sans leur distribuer le moindre fichier.
+- vous pouvez **lire, modifier, redistribuer, vendre** le code, et le
+  **déployer** chez vous ou pour d'autres ;
+- vous pouvez en **reprendre une partie dans un autre projet**, sans avoir à
+  publier les sources de ce projet ;
+- la seule condition est de **garder la mention de copyright et le texte de la
+  licence** dans les copies ;
+- le code est fourni **sans garantie**.
 
-C'est la raison du choix : ce produit est devenu un service qu'on atteint depuis
-un navigateur, et une licence qui ne se déclenche qu'à la distribution de
-fichiers n'y changerait rien. L'application satisfait elle-même cette exigence :
-l'écran d'accueil et l'aide portent tous deux un lien vers le dépôt et la
-version servie. **Si vous
-déployez une version modifiée, ce lien doit mener à votre code, pas à celui-ci.**
+Le projet était sous AGPL-3.0 jusqu'au 29 décembre 2026. David l'a changée pour
+que le simulateur de moteur puisse servir ailleurs, dans un jeu par exemple.
 
-### Ce qui n'est pas sous AGPL
+### Ce qui vient d'ailleurs
 
 | | Provenance | Licence |
 |---|---|---|
 | Les réponses d'échappement de [`public/impulse/`](public/impulse/LISEZMOI.md) | engine-sim, © 2022 AngeTheGreat | MIT |
+| Le simulateur compilé, [`public/sonde/probe.wasm`](public/sonde/), qui contient le cœur d'engine-sim | engine-sim, © 2022 AngeTheGreat ; le reste est de ce dépôt | MIT |
 | Les dépendances de production — Vue, `qrcode-generator`, Leaflet | leurs auteurs | MIT |
 | Celles du serveur — Hono, libSQL, Better Auth | leurs auteurs | MIT |
 | Drizzle, l'ORM du serveur | Drizzle Team | Apache-2.0 |

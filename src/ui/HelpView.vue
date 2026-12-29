@@ -17,11 +17,8 @@ defineEmits<{ close: []; compte: []; visite: [] }>()
 /**
  * L'adresse du code source, et la version servie à cette page.
  *
- * Ce n'est pas une politesse : l'AGPL-3.0 demande, à sa section 13, que celui
- * qui fait tourner le programme comme service en offre la source aux gens qui
- * s'en servent à distance. Un lien dans l'interface est la façon que la licence
- * cite elle-même. La version l'accompagne parce qu'une offre de source qui ne
- * dit pas de quelle version elle parle n'en est pas vraiment une.
+ * La licence MIT ne l'exige pas : le lien reste pour que qui se sert de
+ * l'application trouve le code. La version l'accompagne pour qu'on sache lequel.
  */
 const sourceUrl = 'https://github.com/davidp57/sound-of-speed'
 const appVersion = __APP_VERSION__
@@ -126,7 +123,7 @@ const appVersion = __APP_VERSION__
 
         <h2>Code source et licence</h2>
         <p>
-          Cette application est un logiciel libre, sous licence AGPL-3.0. Son code
+          Cette application est un logiciel libre, sous licence MIT. Son code
           est public : vous pouvez le lire, le modifier, et l'installer sur votre
           propre serveur.
         </p>
